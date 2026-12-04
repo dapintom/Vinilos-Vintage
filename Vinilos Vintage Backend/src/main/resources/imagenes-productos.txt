@@ -1,0 +1,141 @@
+Chevelle|Point #1|Vinilo|/imagenes/vinilos/chevelle-point-1-vinilo.jpg
+Chevelle|Point #1|CD|/imagenes/cd/chevelle-point-1-cd.jpg
+Chevelle|Point #1|Casete|/imagenes/casetes/chevelle-point-1-casete.jpg
+Guns N' Roses|Appetite for Destruction|Vinilo|/imagenes/vinilos/guns-n-roses-appetite-for-destruction-vinilo.jpg
+Guns N' Roses|Appetite for Destruction|CD|/imagenes/cd/guns-n-roses-appetite-for-destruction-cd.jpg
+Guns N' Roses|Appetite for Destruction|Casete|/imagenes/casetes/guns-n-roses-appetite-for-destruction-casete.jpg
+Guns N' Roses|Use Your Illusion II|Vinilo|/imagenes/vinilos/guns-n-roses-use-your-illusion-ii-vinilo.jpg
+Guns N' Roses|Use Your Illusion II|CD|/imagenes/cd/guns-n-roses-use-your-illusion-ii-cd.jpg
+Guns N' Roses|Use Your Illusion II|Casete|/imagenes/casetes/guns-n-roses-use-your-illusion-ii-casete.jpg
+Staind|Break the Cycle|Vinilo|/imagenes/vinilos/staind-break-the-cycle-vinilo.jpg
+Staind|Break the Cycle|CD|/imagenes/cd/staind-break-the-cycle-cd.jpg
+Staind|Break the Cycle|Casete|/imagenes/casetes/staind-break-the-cycle-casete.jpg
+Nirvana|In Utero|Vinilo|/imagenes/vinilos/nirvana-in-utero-vinilo.jpg
+Nirvana|In Utero|CD|/imagenes/cd/nirvana-in-utero-cd.jpg
+Nirvana|In Utero|Casete|/imagenes/casetes/nirvana-in-utero-casete.jpg
+Alice in Chains|Facelift|Vinilo|/imagenes/vinilos/alice-in-chains-facelift-vinilo.jpg
+Alice in Chains|Facelift|CD|/imagenes/cd/alice-in-chains-facelift-cd.jpg
+Alice in Chains|Facelift|Casete|/imagenes/casetes/alice-in-chains-facelift-casete.jpg
+Metallica|Master of Puppets|Vinilo|/imagenes/vinilos/metallica-master-of-puppets-vinilo.jpg
+Metallica|Master of Puppets|CD|/imagenes/cd/metallica-master-of-puppets-cd.jpg
+Metallica|Master of Puppets|Casete|/imagenes/casetes/metallica-master-of-puppets-casete.jpg
+Limp Bizkit|Significant Other|Vinilo|/imagenes/vinilos/limp-bizkit-significant-other-vinilo.jpg
+Limp Bizkit|Significant Other|CD|/imagenes/cd/limp-bizkit-significant-other-cd.jpg
+Limp Bizkit|Significant Other|Casete|/imagenes/casetes/limp-bizkit-significant-other-casete.jpg
+Papa Roach|Infest|Vinilo|/imagenes/vinilos/papa-roach-infest-vinilo.jpg
+Papa Roach|Infest|CD|/imagenes/cd/papa-roach-infest-cd.jpg
+Papa Roach|Infest|Casete|/imagenes/casetes/papa-roach-infest-casete.jpg
+Black Sabbath|Paranoid|Vinilo|/imagenes/vinilos/black-sabbath-paranoid-vinilo.jpg
+Black Sabbath|Paranoid|CD|/imagenes/cd/black-sabbath-paranoid-cd.jpg
+Black Sabbath|Paranoid|Casete|/imagenes/casetes/black-sabbath-paranoid-casete.jpg
+Deep Purple|Machine Head|Vinilo|/imagenes/vinilos/deep-purple-machine-head-vinilo.jpg
+Deep Purple|Machine Head|CD|/imagenes/cd/deep-purple-machine-head-cd.jpg
+Deep Purple|Machine Head|Casete|/imagenes/casetes/deep-purple-machine-head-casete.jpg
+Linkin Park|Hybrid Theory|Vinilo|/imagenes/vinilos/linkin-park-hybrid-theory-vinilo.jpg
+Linkin Park|Hybrid Theory|CD|/imagenes/cd/linkin-park-hybrid-theory-cd.jpg
+Linkin Park|Hybrid Theory|Casete|/imagenes/casetes/linkin-park-hybrid-theory-casete.jpg
+Evanescence|Fallen|Vinilo|/imagenes/vinilos/evanescence-fallen-vinilo.jpg
+Evanescence|Fallen|CD|/imagenes/cd/evanescence-fallen-cd.jpg
+Evanescence|Fallen|Casete|/imagenes/casetes/evanescence-fallen-casete.jpg
+Linkin Park|Meteora|Vinilo|/imagenes/vinilos/linkin-park-meteora-vinilo.jpg
+Linkin Park|Meteora|CD|/imagenes/cd/linkin-park-meteora-cd.jpg
+Linkin Park|Meteora|Casete|/imagenes/casetes/linkin-park-meteora-casete.jpg
+Linkin Park|Minutes to Midnight|Vinilo|/imagenes/vinilos/linkin-park-minutes-to-midnight-vinilo.jpg
+Linkin Park|Minutes to Midnight|CD|/imagenes/cd/linkin-park-minutes-to-midnight-cd.jpg
+Linkin Park|Minutes to Midnight|Casete|/imagenes/casetes/linkin-park-minutes-to-midnight-casete.jpg
+Linkin Park|Living Things|Vinilo|/imagenes/vinilos/linkin-park-living-things-vinilo.jpg
+Linkin Park|Living Things|CD|/imagenes/cd/linkin-park-living-things-cd.jpg
+Linkin Park|Living Things|Casete|/imagenes/casetes/linkin-park-living-things-casete.jpg
+Linkin Park|From Zero|Vinilo|/imagenes/vinilos/linkin-park-from-zero-vinilo.jpg
+Linkin Park|From Zero|CD|/imagenes/cd/linkin-park-from-zero-cd.jpg
+Linkin Park|From Zero|Casete|/imagenes/casetes/linkin-park-from-zero-casete.jpg
+AC/DC|Back in Black|Vinilo|/imagenes/vinilos/ac-dc-back-in-black-vinilo.jpg
+AC/DC|Back in Black|CD|/imagenes/cd/ac-dc-back-in-black-cd.jpg
+AC/DC|Back in Black|Casete|/imagenes/casetes/ac-dc-back-in-black-casete.jpg
+Led Zeppelin|Led Zeppelin IV|Vinilo|/imagenes/vinilos/led-zeppelin-iv-vinilo.jpg
+Led Zeppelin|Led Zeppelin IV|CD|/imagenes/cd/led-zeppelin-iv-cd.jpg
+Led Zeppelin|Led Zeppelin IV|Casete|/imagenes/casetes/led-zeppelin-iv-casete.jpg
+Queen|A Night at the Opera|Vinilo|/imagenes/vinilos/queen-a-night-at-the-opera-vinilo.jpg
+Queen|A Night at the Opera|CD|/imagenes/cd/queen-a-night-at-the-opera-cd.jpg
+Queen|A Night at the Opera|Casete|/imagenes/casetes/queen-a-night-at-the-opera-casete.jpg
+Pink Floyd|The Dark Side of the Moon|Vinilo|/imagenes/vinilos/pink-floyd-the-dark-side-of-the-moon-vinilo.jpg
+Pink Floyd|The Dark Side of the Moon|CD|/imagenes/cd/pink-floyd-the-dark-side-of-the-moon-cd.jpg
+Pink Floyd|The Dark Side of the Moon|Casete|/imagenes/casetes/pink-floyd-the-dark-side-of-the-moon-casete.jpg
+The Rolling Stones|Sticky Fingers|Vinilo|/imagenes/vinilos/rolling-stones-sticky-fingers-vinilo.jpg
+The Rolling Stones|Sticky Fingers|CD|/imagenes/cd/rolling-stones-sticky-fingers-cd.jpg
+The Rolling Stones|Sticky Fingers|Casete|/imagenes/casetes/rolling-stones-sticky-fingers-casete.jpg
+The Doors|The Doors|Vinilo|/imagenes/vinilos/the-doors-the-doors-vinilo.jpg
+The Doors|The Doors|CD|/imagenes/cd/the-doors-the-doors-cd.jpg
+The Doors|The Doors|Casete|/imagenes/casetes/the-doors-the-doors-casete.jpg
+B.B. King|Live at the Regal|Vinilo|/imagenes/vinilos/bb-king-live-at-the-regal-vinilo.jpg
+B.B. King|Live at the Regal|CD|/imagenes/cd/bb-king-live-at-the-regal-cd.jpg
+B.B. King|Live at the Regal|Casete|/imagenes/casetes/bb-king-live-at-the-regal-casete.jpg
+Muddy Waters|Folk Singer|Vinilo|/imagenes/vinilos/muddy-waters-folk-singer-vinilo.jpg
+Muddy Waters|Folk Singer|CD|/imagenes/cd/muddy-waters-folk-singer-cd.jpg
+Muddy Waters|Folk Singer|Casete|/imagenes/casetes/muddy-waters-folk-singer-casete.jpg
+Stevie Ray Vaughan|Texas Flood|Vinilo|/imagenes/vinilos/stevie-ray-vaughan-texas-flood-vinilo.jpg
+Stevie Ray Vaughan|Texas Flood|CD|/imagenes/cd/stevie-ray-vaughan-texas-flood-cd.jpg
+Stevie Ray Vaughan|Texas Flood|Casete|/imagenes/casetes/stevie-ray-vaughan-texas-flood-casete.jpg
+Eric Clapton|Slowhand|Vinilo|/imagenes/vinilos/eric-clapton-slowhand-vinilo.jpg
+Eric Clapton|Slowhand|CD|/imagenes/cd/eric-clapton-slowhand-cd.jpg
+Eric Clapton|Slowhand|Casete|/imagenes/casetes/eric-clapton-slowhand-casete.jpg
+Ray Charles|What'd I Say|Vinilo|/imagenes/vinilos/ray-charles-whatd-i-say-vinilo.jpg
+Ray Charles|What'd I Say|CD|/imagenes/cd/ray-charles-whatd-i-say-cd.jpg
+Ray Charles|What'd I Say|Casete|/imagenes/casetes/ray-charles-whatd-i-say-casete.jpg
+Aretha Franklin|Lady Soul|Vinilo|/imagenes/vinilos/aretha-franklin-lady-soul-vinilo.jpg
+Aretha Franklin|Lady Soul|CD|/imagenes/cd/aretha-franklin-lady-soul-cd.jpg
+Aretha Franklin|Lady Soul|Casete|/imagenes/casetes/aretha-franklin-lady-soul-casete.jpg
+Marvin Gaye|What's Going On|Vinilo|/imagenes/vinilos/marvin-gaye-whats-going-on-vinilo.jpg
+Marvin Gaye|What's Going On|CD|/imagenes/cd/marvin-gaye-whats-going-on-cd.jpg
+Marvin Gaye|What's Going On|Casete|/imagenes/casetes/marvin-gaye-whats-going-on-casete.jpg
+Nirvana|Nevermind|Vinilo|/imagenes/vinilos/nirvana-nevermind-vinilo.jpg
+Nirvana|Nevermind|CD|/imagenes/cd/nirvana-nevermind-cd.jpg
+Nirvana|Nevermind|Casete|/imagenes/casetes/nirvana-nevermind-casete.jpg
+Pearl Jam|Ten|Vinilo|/imagenes/vinilos/pearl-jam-ten-vinilo.jpg
+Pearl Jam|Ten|CD|/imagenes/cd/pearl-jam-ten-cd.jpg
+Pearl Jam|Ten|Casete|/imagenes/casetes/pearl-jam-ten-casete.jpg
+Soundgarden|Superunknown|Vinilo|/imagenes/vinilos/soundgarden-superunknown-vinilo.jpg
+Soundgarden|Superunknown|CD|/imagenes/cd/soundgarden-superunknown-cd.jpg
+Soundgarden|Superunknown|Casete|/imagenes/casetes/soundgarden-superunknown-casete.jpg
+Alice in Chains|Dirt|Vinilo|/imagenes/vinilos/alice-in-chains-dirt-vinilo.jpg
+Alice in Chains|Dirt|CD|/imagenes/cd/alice-in-chains-dirt-cd.jpg
+Alice in Chains|Dirt|Casete|/imagenes/casetes/alice-in-chains-dirt-casete.jpg
+Stone Temple Pilots|Core|Vinilo|/imagenes/vinilos/stone-temple-pilots-core-vinilo.jpg
+Stone Temple Pilots|Core|CD|/imagenes/cd/stone-temple-pilots-core-cd.jpg
+Stone Temple Pilots|Core|Casete|/imagenes/casetes/stone-temple-pilots-core-casete.jpg
+Skid Row|Skid Row|Vinilo|/imagenes/vinilos/skid-row-skid-row-vinilo.jpg
+Skid Row|Skid Row|CD|/imagenes/cd/skid-row-skid-row-cd.jpg
+Skid Row|Skid Row|Casete|/imagenes/casetes/skid-row-skid-row-casete.jpg
+Chevelle|Polera Chevelle|Polera|/imagenes/poleras/chevelle-polera.jpg
+Guns N' Roses|Polera Guns N' Roses|Polera|/imagenes/poleras/guns-n-roses-polera.jpg
+Staind|Polera Staind|Polera|/imagenes/poleras/staind-polera.jpg
+Nirvana|Polera Nirvana|Polera|/imagenes/poleras/nirvana-polera.jpg
+Alice in Chains|Polera Alice in Chains|Polera|/imagenes/poleras/alice-in-chains-polera.jpg
+Metallica|Polera Metallica|Polera|/imagenes/poleras/metallica-polera.jpg
+Limp Bizkit|Polera Limp Bizkit|Polera|/imagenes/poleras/limp-bizkit-polera.jpg
+Papa Roach|Polera Papa Roach|Polera|/imagenes/poleras/papa-roach-polera.jpg
+Black Sabbath|Polera Black Sabbath|Polera|/imagenes/poleras/black-sabbath-polera.jpg
+Deep Purple|Polera Deep Purple|Polera|/imagenes/poleras/deep-purple-polera.jpg
+Linkin Park|Polera Linkin Park|Polera|/imagenes/poleras/linkin-park-polera.jpg
+Evanescence|Polera Evanescence|Polera|/imagenes/poleras/evanescence-polera.jpg
+AC/DC|Polera AC/DC|Polera|/imagenes/poleras/ac-dc-polera.jpg
+Led Zeppelin|Polera Led Zeppelin|Polera|/imagenes/poleras/led-zeppelin-polera.jpg
+Queen|Polera Queen|Polera|/imagenes/poleras/queen-polera.jpg
+Pink Floyd|Polera Pink Floyd|Polera|/imagenes/poleras/pink-floyd-polera.jpg
+The Rolling Stones|Polera The Rolling Stones|Polera|/imagenes/poleras/rolling-stones-polera.jpg
+The Doors|Polera The Doors|Polera|/imagenes/poleras/the-doors-polera.jpg
+B.B. King|Polera B.B. King|Polera|/imagenes/poleras/bb-king-polera.jpg
+Muddy Waters|Polera Muddy Waters|Polera|/imagenes/poleras/muddy-waters-polera.jpg
+Stevie Ray Vaughan|Polera Stevie Ray Vaughan|Polera|/imagenes/poleras/stevie-ray-vaughan-polera.jpg
+Eric Clapton|Polera Eric Clapton|Polera|/imagenes/poleras/eric-clapton-polera.jpg
+Ray Charles|Polera Ray Charles|Polera|/imagenes/poleras/ray-charles-polera.jpg
+Aretha Franklin|Polera Aretha Franklin|Polera|/imagenes/poleras/aretha-franklin-polera.jpg
+Marvin Gaye|Polera Marvin Gaye|Polera|/imagenes/poleras/marvin-gaye-polera.jpg
+Pearl Jam|Polera Pearl Jam|Polera|/imagenes/poleras/pearl-jam-polera.jpg
+Soundgarden|Polera Soundgarden|Polera|/imagenes/poleras/soundgarden-polera.jpg
+Stone Temple Pilots|Polera Stone Temple Pilots|Polera|/imagenes/poleras/stone-temple-pilots-polera.jpg
+Skid Row|Polera Skid Row|Polera|/imagenes/poleras/skid-row-polera.jpg
+Linkin Park|Polera Linkin Park - Meteora - Negra|Polera|/imagenes/poleras/linkin-park-meteora-negra-polera.jpg
+Linkin Park|Polera Linkin Park - Meteora - Blanca|Polera|/imagenes/poleras/linkin-park-meteora-blanca-polera.jpg
+Linkin Park|Polera Linkin Park - Minutes to Midnight - Negra|Polera|/imagenes/poleras/linkin-park-minutes-to-midnight-negra-polera.png
+Linkin Park|Polera Linkin Park - Minutes to Midnight - Blanca|Polera|/imagenes/poleras/linkin-park-minutes-to-midnight-blanca-polera.jpg

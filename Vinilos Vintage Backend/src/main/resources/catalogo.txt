@@ -1,0 +1,36 @@
+Chevelle|Point #1|1999|Metal alternativo
+Guns N' Roses|Appetite for Destruction|1987|Hard rock
+Guns N' Roses|Use Your Illusion II|1991|Hard rock
+Staind|Break the Cycle|2001|Metal alternativo
+Nirvana|In Utero|1993|Grunge
+Alice in Chains|Facelift|1990|Grunge
+Metallica|Master of Puppets|1986|Thrash metal
+Limp Bizkit|Significant Other|1999|Nu metal
+Papa Roach|Infest|2000|Nu metal
+Black Sabbath|Paranoid|1970|Heavy metal
+Deep Purple|Machine Head|1972|Hard rock
+Linkin Park|Hybrid Theory|2000|Nu metal
+Evanescence|Fallen|2003|Metal alternativo
+Linkin Park|Meteora|2003|Nu metal
+Linkin Park|Minutes to Midnight|2007|Rock alternativo
+Linkin Park|Living Things|2012|Rock alternativo
+Linkin Park|From Zero|2024|Rock alternativo
+AC/DC|Back in Black|1980|Hard rock
+Led Zeppelin|Led Zeppelin IV|1971|Hard rock
+Queen|A Night at the Opera|1975|Rock
+Pink Floyd|The Dark Side of the Moon|1973|Rock progresivo
+The Rolling Stones|Sticky Fingers|1971|Blues rock
+The Doors|The Doors|1967|Rock
+B.B. King|Live at the Regal|1965|Blues
+Muddy Waters|Folk Singer|1964|Blues
+Stevie Ray Vaughan|Texas Flood|1983|Blues rock
+Eric Clapton|Slowhand|1977|Blues rock
+Ray Charles|What'd I Say|1959|R&B
+Aretha Franklin|Lady Soul|1968|R&B
+Marvin Gaye|What's Going On|1971|R&B
+Nirvana|Nevermind|1991|Grunge
+Pearl Jam|Ten|1991|Grunge
+Soundgarden|Superunknown|1994|Grunge
+Alice in Chains|Dirt|1992|Grunge
+Stone Temple Pilots|Core|1992|Grunge
+Skid Row|Skid Row|1989|Hard rock

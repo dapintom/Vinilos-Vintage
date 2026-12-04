@@ -1,0 +1,29 @@
+Chevelle|Metal alternativo|polera-1
+Guns N' Roses|Hard rock|polera-2
+Staind|Metal alternativo|polera-3
+Nirvana|Grunge|polera-4
+Alice in Chains|Grunge|polera-5
+Metallica|Thrash metal|polera-6
+Limp Bizkit|Nu metal|polera-7
+Papa Roach|Nu metal|polera-8
+Black Sabbath|Heavy metal|polera-9
+Deep Purple|Hard rock|polera-10
+Linkin Park|Nu metal|polera-11
+Evanescence|Metal alternativo|polera-12
+AC/DC|Hard rock|polera-13
+Led Zeppelin|Hard rock|polera-14
+Queen|Rock|polera-15
+Pink Floyd|Rock progresivo|polera-16
+The Rolling Stones|Blues rock|polera-17
+The Doors|Rock|polera-18
+B.B. King|Blues|polera-19
+Muddy Waters|Blues|polera-20
+Stevie Ray Vaughan|Blues rock|polera-21
+Eric Clapton|Blues rock|polera-22
+Ray Charles|R&B|polera-23
+Aretha Franklin|R&B|polera-24
+Marvin Gaye|R&B|polera-25
+Pearl Jam|Grunge|polera-26
+Soundgarden|Grunge|polera-27
+Stone Temple Pilots|Grunge|polera-28
+Skid Row|Hard rock|skid-row-polera
